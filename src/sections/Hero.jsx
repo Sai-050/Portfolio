@@ -144,7 +144,7 @@ export default function Hero() {
               <img
                 src={avatarImg}
                 alt="Jaya Sai Marni Profile Avatar"
-                className="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-500"
+                className="w-full h-full object-cover object-top grayscale-[20%] hover:grayscale-0 transition-all duration-500"
               />
             </div>
 
